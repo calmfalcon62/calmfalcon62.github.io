@@ -1,0 +1,857 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>骑蛇难下_阴泽源小说_寂寞书屋在线阅读</title>
+<meta name="description" content="骑蛇难下by阴泽源寂寞书屋在线阅读，收录作品简介、人物关系、章节速览与读者点评，支持章节筛选与评论展开，感受作品人物成长与情节张力的完整介绍。">
+<meta name="keywords" content="骑蛇难下,阴泽源,寂寞书屋,在线阅读">
+<meta name="theme-color" content="#173f3a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#12211f;
+  --ink-soft:#3f5450;
+  --paper:#f3f7f5;
+  --card:#ffffff;
+  --brand:#17675c;
+  --brand-deep:#0e4a42;
+  --accent:#c58a1c;
+  --line:#d6e2de;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,33,31,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;outline:2px solid var(--accent);outline-offset:2px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+::selection{background:#bfe0d9;color:#0b2b27}
+
+.container{width:min(1120px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(243,247,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;padding:.7rem 0}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"蛇";display:inline-grid;place-items:center;
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#2f9a86);
+  color:#fff;font-size:1rem;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .9rem;font-size:.9rem;cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap;margin-left:auto}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.92rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#dcece7;color:var(--brand-deep);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:linear-gradient(150deg,#0e4a42 0%,#17675c 45%,#2b8a77 100%);
+  color:#eaf5f2;padding:3.4rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-12vh;
+  width:46vw;height:60vh;border-radius:50%;
+  background:radial-gradient(circle,rgba(197,138,28,.35),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.25fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.75rem,3.4vw,2.9rem);margin:.2rem 0 .8rem;line-height:1.28;letter-spacing:.02em}
+.hero h1 span{color:#f4cf7d}
+.hero p.lead{font-size:1.02rem;color:#d3e8e3;max-width:46ch}
+.badge-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:.9rem}
+.badge{
+  border:1px solid rgba(244,207,125,.55);color:#f4cf7d;
+  border-radius:999px;padding:.2rem .75rem;font-size:.8rem;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:12px;
+  padding:.7rem 1.35rem;font-size:.95rem;font-weight:600;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#20160a}
+.btn-primary:hover{background:#e0a233;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:transparent;color:#eaf5f2;border-color:rgba(234,245,242,.5)}
+.btn-ghost:hover{background:rgba(234,245,242,.14);transform:translateY(-2px);text-decoration:none}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.3);transform:rotate(1.2deg)}
+.hero-figure img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.6rem}
+.stat{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:.9rem 1rem}
+.stat b{display:block;font-size:1.5rem;color:#f4cf7d;line-height:1.2}
+.stat span{font-size:.82rem;color:#cbe3dd}
+
+/* sections */
+section{padding:3.4rem 0}
+.sec-head{margin-bottom:1.8rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand);font-weight:700;margin-bottom:.35rem;
+}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,2rem);margin:0 0 .5rem;line-height:1.35}
+.sec-head p{margin:0;color:var(--ink-soft);max-width:70ch}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:start}
+.about-grid p{color:var(--ink-soft)}
+.quote-card{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:var(--radius);padding:1.3rem 1.4rem;box-shadow:var(--shadow);
+}
+.quote-card q{display:block;font-size:1.02rem;color:var(--ink);margin-bottom:.6rem}
+.quote-card cite{font-style:normal;font-size:.86rem;color:var(--brand-deep)}
+.fact-list{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.6rem}
+.fact-list li{display:flex;gap:.7rem;font-size:.93rem;color:var(--ink-soft)}
+.fact-list li::before{content:"◆";color:var(--accent);font-size:.7rem;line-height:1.9}
+
+/* chapters */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.search-input{
+  flex:1 1 240px;min-width:0;padding:.65rem .9rem;border-radius:12px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-input:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.tabs{display:flex;gap:.4rem;flex-wrap:wrap}
+.tab{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.4rem .95rem;font-size:.86rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.tab:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tab[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chapter-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.1rem}
+.chapter-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.15rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;gap:.55rem;
+}
+.chapter-card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(18,33,31,.13);border-color:#b8d3cc}
+.chapter-card h3{margin:0;font-size:1.05rem}
+.chapter-card h3 a{color:var(--brand-deep)}
+.chapter-card p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.chapter-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#6d817c;margin-top:auto}
+.tag{background:#e5f1ee;color:var(--brand-deep);border-radius:999px;padding:.1rem .6rem;font-size:.76rem;font-weight:600}
+.empty-tip{padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);display:none}
+
+/* cast */
+.cast-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.2rem}
+.cast-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.cast-card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(18,33,31,.13)}
+.cast-card img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.cast-body{padding:1rem 1.1rem 1.2rem}
+.cast-body h3{margin:0 0 .25rem;font-size:1.02rem}
+.cast-body .role{font-size:.82rem;color:var(--accent);font-weight:700;margin-bottom:.5rem;display:block}
+.cast-body p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* reviews */
+.review-list{display:grid;gap:1rem}
+.review{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;box-shadow:var(--shadow);
+}
+.review-head{display:flex;gap:.75rem;align-items:center;margin-bottom:.5rem}
+.avatar{
+  width:42px;height:42px;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#3aa28c);color:#fff;font-weight:700;font-size:.95rem;flex:0 0 auto;
+}
+.review-head strong{font-size:.95rem;display:block;line-height:1.3}
+.review-head small{color:#6d817c;font-size:.8rem}
+.review p{margin:.2rem 0 .8rem;color:var(--ink-soft);font-size:.94rem}
+.review-actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .85rem;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act.liked{background:#fdeee9;border-color:#e7a48f;color:#b4522f}
+.act.saved{background:#e9f4e5;border-color:#9cc48c;color:#3d6f28}
+.comment-panel{display:none;margin-top:.85rem;border-top:1px dashed var(--line);padding-top:.8rem}
+.comment-panel.open{display:block}
+.comment-item{font-size:.88rem;color:var(--ink-soft);padding:.35rem 0;border-bottom:1px dotted #e4ecea}
+.comment-item:last-child{border-bottom:0}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;cursor:pointer;
+  font-size:.98rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";color:var(--brand);font-size:1.2rem;line-height:1;transition:transform .2s}
+.faq-q[aria-expanded="true"]::after{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1rem;color:var(--ink-soft);font-size:.93rem}
+.faq-a.open{display:block}
+
+/* subscribe */
+.subscribe{
+  background:linear-gradient(140deg,#0e4a42,#1d7a69);color:#e8f4f1;
+  border-radius:24px;padding:2.4rem 2rem;display:grid;grid-template-columns:1.15fr .85fr;
+  gap:1.8rem;align-items:center;
+}
+.subscribe h2{margin:.2rem 0 .6rem;font-size:clamp(1.3rem,2.2vw,1.8rem)}
+.subscribe p{color:#c9e2dc;margin:0 0 1.1rem}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 200px;min-width:0;padding:.75rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;
+}
+.sub-form input::placeholder{color:#b6d4cd}
+.sub-form input:focus{outline:2px solid var(--accent)}
+.sub-note{font-size:.82rem;color:#a9cbc3;margin-top:.7rem}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#12211f;color:#eaf5f2;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+.site-footer{background:#0e1f1d;color:#b8ccc7;padding:2.6rem 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#eaf5f2;font-size:1rem;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.88rem;color:#a7bfba}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#cfe4df}
+.site-footer a:hover{color:#f4cf7d}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8ba5a0;
+}
+
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:80;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 22px rgba(14,74,66,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s,background .2s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-grid,.about-grid,.subscribe,.footer-grid{grid-template-columns:1fr}
+  .hero-figure{max-width:420px;margin-inline:auto}
+  .hero h1{font-size:clamp(1.6rem,5vw,2.3rem)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;flex-direction:column;width:100%;
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:.5rem;margin-top:.5rem;
+    box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .9rem;border-radius:10px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  section{padding:2.6rem 0}
+  .subscribe{padding:1.8rem 1.3rem;border-radius:18px}
+  .hero{padding:2.4rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important;animation:none!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="骑蛇难下 首页">骑蛇难下</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">导航菜单</button>
+    <nav class="nav" id="siteNav" aria-label="页面导航">
+      <a href="#about" class="active">作品简介</a>
+      <a href="#chapters">章节速览</a>
+      <a href="#cast">人物关系</a>
+      <a href="#reviews">读者点评</a>
+      <a href="#faq">常见问答</a>
+      <a href="#subscribe">订阅更新</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <div class="badge-row">
+            <span class="badge">阴泽源 著</span>
+            <span class="badge">寂寞书屋 收录</span>
+            <span class="badge">悬疑 · 家族 · 成长</span>
+          </div>
+          <h1 id="heroTitle">骑蛇难下：一部关于抉择与回望的长篇故事</h1>
+          <p class="lead">当一次看似偶然的相遇，把年轻主人公推入一座废弃窑镇的风雨之中，《骑蛇难下》用克制而锋利的笔触，写下三代人的秘密与和解。寂寞书屋整理版权页、章节脉络与读者讨论，陪你把故事读得更透。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#chapters">进入章节速览</a>
+            <a class="btn btn-ghost" href="#about">了解作品背景</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="《骑蛇难下》故事场景：雨后山城老街与潮湿石阶，象征作品中的悬疑氛围" loading="eager" width="800" height="1000">
+        </figure>
+      </div>
+
+      <div class="stats" role="list" aria-label="作品基础数据">
+        <div class="stat" role="listitem"><b>46</b><span>已收录章节</span></div>
+        <div class="stat" role="listitem"><b>18.6万</b><span>正文总字数</span></div>
+        <div class="stat" role="listitem"><b>4.7</b><span>读者综合评分</span></div>
+        <div class="stat" role="listitem"><b>2026</b><span>载入寂寞书屋</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">About the Story</span>
+        <h2 id="aboutTitle">《骑蛇难下》讲了一个怎样的故事</h2>
+        <p>《骑蛇难下》由阴泽源创作，寂寞书屋完整收录。作品以“骑蛇”这一民间隐喻为引子，写一个被家族旧事牵引的青年，如何在不断的追问中被迫站上选择的岔路。</p>
+      </div>
+
+      <div class="about-grid">
+        <div>
+          <h3>从一次返乡开始的长夜</h3>
+          <p>故事从南方山城的一场秋雨写起。主人公程砚舟因祖父遗留的一只铁皮箱回到早已搬迁的老窑镇，箱中是一张褪色的名单与半枚铜扣。名单上的人名，大多已不在人世；而唯一还活着的那一位，正是镇上口碑最好的小学老校长。为了弄清名单的来历，程砚舟在废弃窑洞、旧渡口与雨夜的祠堂之间来回奔走，也一点点撞开了父辈讳莫如深的往事。</p>
+          <p>阴泽源在《骑蛇难下》里并不急于揭底。他把线索藏在琐碎的生活细节中：一碗放凉的面、一张被反复折叠的车票、一句说了一半便咽回去的话。小说真正想追问的，不是“谁做了什么”，而是“知道真相之后，一个人还愿不愿意照原来的样子活下去”。</p>
+          <h3>为什么会叫“骑蛇难下”</h3>
+          <p>书名取自山城里一句老话：骑上蛇背的人，往前往后都是错。阴泽源借这句俗语写命运的尴尬位置——主人公既不是旁观者，也没有能力做裁决者。他像所有普通人一样，被旧事推着走，只能在每一个当下，做出自己能承担的选择。这也是《骑蛇难下》最打动读者的地方：它没有把人物写成英雄，而是写成了和我们一样会犹豫、会退缩、会回头的人。</p>
+          <ul class="fact-list">
+            <li><strong>体量</strong>：全篇四十六章，正文约十八万六千字，适合分阶段阅读。</li>
+            <li><strong>气质</strong>：节奏沉着、信息密度高，后半程反转集中在“雨夜祠堂”与“渡口对质”两幕。</li>
+            <li><strong>看点</strong>：家族悬疑为骨，人物成长为肉，民俗细节为血肉之间的缝隙。</li>
+          </ul>
+        </div>
+
+        <aside class="quote-card" aria-label="作者创作札记">
+          <q>我写《骑蛇难下》，是想把那些被说成“过去了”的事情，重新放回桌面上。它们没有过去，只是一直没人愿意开口。</q>
+          <cite>—— 阴泽源，创作札记节选</cite>
+          <p style="margin-top:1rem;font-size:.9rem;color:var(--ink-soft)">寂寞书屋访谈中，阴泽源提到《骑蛇难下》的最初构想来自一份旧族谱。“我翻到某一页时，发现有六个人的名字被墨涂掉了。那六个空洞的位置，比任何文字都更像一个故事的开头。”此后三年，作者陆续拜访了四座山城的老窑工，把口述里的细节一点点缝进小说。</p>
+          <p style="font-size:.9rem;color:var(--ink-soft)">访谈还透露，全书最后一章在截稿前被重写了七遍。阴泽源坚持不给结局留一个漂亮的修辞，而是让它停在一件很日常的小事上：程砚舟把铜扣放回铁皮箱，合上盖，听见雨停了。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTERS -->
+  <section id="chapters" aria-labelledby="chaptersTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Chapter Guide</span>
+        <h2 id="chaptersTitle">章节速览与线索筛选</h2>
+        <p>按卷目筛选或直接搜索章节关键词，快速定位《骑蛇难下》中的关键桥段。以下为寂寞书屋整理的导读卡片，便于对照阅读。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="chapterSearch" class="sr-only" style="position:absolute;left:-9999px">搜索章节</label>
+        <input class="search-input" id="chapterSearch" type="search" placeholder="输入关键词，如：窑洞、渡口、祠堂……" autocomplete="off">
+        <div class="tabs" role="group" aria-label="卷目筛选">
+          <button class="tab" data-tag="all" aria-pressed="true">全部章节</button>
+          <button class="tab" data-tag="起程" aria-pressed="false">起程卷</button>
+          <button class="tab" data-tag="回溯" aria-pressed="false">回溯卷</button>
+          <button class="tab" data-tag="抉择" aria-pressed="false">抉择卷</button>
+        </div>
+      </div>
+
+      <div class="chapter-grid" id="chapterGrid">
+        <article class="chapter-card" data-tag="起程" data-title="第一章 铁皮箱里的名单 秋雨 窑镇">
+          <h3><a href="#chapters">第一章 铁皮箱里的名单</a></h3>
+          <p>程砚舟在祖父的旧屋翻出一只生锈铁皮箱，里面除了半枚铜扣，还有一张写满人名与年份的名单。</p>
+          <div class="chapter-meta"><span class="tag">起程</span><span>约 4200 字</span></div>
+        </article>
+        <article class="chapter-card" data-tag="起程" data-title="第三章 冷面馆与老校长 秋雨 面馆 名单">
+          <h3><a href="#chapters">第三章 冷面馆与老校长</a></h3>
+          <p>名单上唯一在世的名字找到了。老校长请程砚舟吃了一碗放凉的面，说了一句没说完的话。</p>
+          <div class="chapter-meta"><span class="tag">起程</span><span>约 3900 字</span></div>
+        </article>
+        <article class="chapter-card" data-tag="回溯" data-title="第九章 窑洞深处的标记 窑洞 铜扣 刻痕">
+          <h3><a href="#chapters">第九章 窑洞深处的标记</a></h3>
+          <p>废弃窑洞里出现与铜扣形状吻合的刻痕。程砚舟意识到，这枚铜扣或许是一把钥匙。</p>
+          <div class="chapter-meta"><span class="tag">回溯</span><span>约 4500 字</span></div>
+        </article>
+        <article class="chapter-card" data-tag="回溯" data-title="第十五章 渡口旧事 渡口 船工 火">
+          <h3><a href="#chapters">第十五章 渡口旧事</a></h3>
+          <p>老船工讲述四十年前的那个冬夜：一场火，一艘船，以及一个被所有人默契忽略的名字。</p>
+          <div class="chapter-meta"><span class="tag">回溯</span><span>约 4700 字</span></div>
+        </article>
+        <article class="chapter-card" data-tag="回溯" data-title="第二十二章 族谱被涂掉的六行 族谱 墨迹 空白">
+          <h3><a href="#chapters">第二十二章 族谱被涂掉的六行</a></h3>
+          <p>在祠堂的旧木匮中，族谱上六行名字被墨迹覆去，唯有纸背的压痕还原出部分笔画。</p>
+          <div class="chapter-meta"><span class="tag">回溯</span><span>约 5100 字</span></div>
+        </article>
+        <article class="chapter-card" data-tag="抉择" data-title="第三十章 雨夜祠堂 祠堂 雨夜 对质">
+          <h3><a href="#chapters">第三十章 雨夜祠堂</a></h3>
+          <p>全书第一个高潮。三个人在雨夜祠堂对峙，旧账被一页翻到最底，也翻出了新的伤口。</p>
+          <div class="chapter-meta"><span class="tag">抉择</span><span>约 5600 字</span></div>
+        </article>
+        <article class="chapter-card" data-tag="抉择" data-title="第三十八章 渡口对质 渡口 对质 铜扣">
+          <h3><a href="#chapters">第三十八章 渡口对质</a></h3>
+          <p>铜扣的另一半出现。程砚舟第一次主动做出判断，而不是等别人告诉他该怎么办。</p>
+          <div class="chapter-meta"><span class="tag">抉择</span><span>约 5000 字</span></div>
+        </article>
+        <article class="chapter-card" data-tag="抉择" data-title="第四十六章 雨停了 尾声 铁皮箱 雨停">
+          <h3><a href="#chapters">第四十六章 雨停了</a></h3>
+          <p>尾声。铜扣回到铁皮箱，盖合上，雨停了。有些答案没有被说出口，但位置已经摆好。</p>
+          <div class="chapter-meta"><span class="tag">抉择</span><span>约 3600 字</span></div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的章节，试试其它关键词，例如“祠堂”或“渡口”。</p>
+    </div>
+  </section>
+
+  <!-- CAST -->
+  <section id="cast" aria-labelledby="castTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Characters</span>
+        <h2 id="castTitle">人物关系与角色速写</h2>
+        <p>《骑蛇难下》的张力，来自人物之间那种说不清却剪不断的牵连。以下四位是推动全书走向的关键角色。</p>
+      </div>
+
+      <div class="cast-grid">
+        <article class="cast-card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=70" alt="《骑蛇难下》主角程砚舟的角色参考形象：神情沉静的年轻男子" loading="lazy" width="600" height="480">
+          <div class="cast-body">
+            <h3>程砚舟</h3>
+            <span class="role">主角 · 追问者</span>
+            <p>二十六岁，省城一家旧书修复工作室的学徒。手上功夫细，嘴上话少。回到窑镇后，他第一次发现，自己熟悉的家族叙事里处处是缝。</p>
+          </div>
+        </article>
+        <article class="cast-card">
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=600&q=70" alt="《骑蛇难下》中老校长的角色参考形象：白发温和的长者" loading="lazy" width="600" height="480">
+          <div class="cast-body">
+            <h3>周敬山</h3>
+            <span class="role">老校长 · 守口人</span>
+            <p>名单上唯一在世者。他既想把事情交代清楚，又怕当年那场火重新烧起来。全书最大的沉默，都在他这里。</p>
+          </div>
+        </article>
+        <article class="cast-card">
+          <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?auto=format&fit=crop&w=600&q=70" alt="《骑蛇难下》中船工老贺的角色参考形象：皮肤黝黑的年长男子" loading="lazy" width="600" height="480">
+          <div class="cast-body">
+            <h3>贺德海</h3>
+            <span class="role">老船工 · 见证者</span>
+            <p>渡口最后一班船的掌舵人。他记得火光亮起时谁在场，也记得谁中途离开。他愿意讲，但只肯讲自己亲眼看到的部分。</p>
+          </div>
+        </article>
+        <article class="cast-card">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=70" alt="《骑蛇难下》中程雨婷的角色参考形象：安静坚定的年轻女子" loading="lazy" width="600" height="480">
+          <div class="cast-body">
+            <h3>程雨婷</h3>
+            <span class="role">堂姐 · 同行者</span>
+            <p>留在镇上的中学语文老师。她比程砚舟更早察觉不对劲，却选择沉默多年。她的转变，构成全书第二条成长线。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" aria-labelledby="reviewsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Readers' Voice</span>
+        <h2 id="reviewsTitle">读者点评与讨论</h2>
+        <p>以下点评由寂寞书屋读者社区整理。点“赞”可记录你的态度，点“收藏”可留待回头细看，展开评论可查看讨论。</p>
+      </div>
+
+      <div class="review-list" id="reviewList">
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div>
+              <strong>林间有雾</strong>
+              <small>2026年11月 · 读完第三十章后写下</small>
+            </div>
+          </div>
+          <p>《骑蛇难下》最厉害的一点，是它把悬疑写得像生活本身。那些线索不是被摆出来给你破的，是被人无意间说漏的。雨夜祠堂那一章，我把同一段看了三遍，才明白老校长当年为什么没有开口。</p>
+          <div class="review-actions">
+            <button class="act" data-like="12">赞 <span class="num">86</span></button>
+            <button class="act" data-save>收藏</button>
+            <button class="act" data-comment>展开评论 3</button>
+          </div>
+          <div class="comment-panel">
+            <p class="comment-item">青瓦巷：同意，老校长的人设太真实了，不是恶人，只是害怕。</p>
+            <p class="comment-item">南坡小满：“那个位置比任何文字都像故事开头”，这句我抄本子上了。</p>
+            <p class="comment-item">阿蛰：我更好奇程雨婷在第几章开始松口的，得回去重看。</p>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div>
+              <strong>陈屿的读者</strong>
+              <small>2026年11月 · 标注过第十五章</small>
+            </div>
+          </div>
+          <p>阴泽源的文风很沉，节奏不快，但每一句话都在推着人往下走。渡口旧事那一段，老船工讲得云淡风轻，读者却知道火里丢了什么。这样的克制，比任何煽情都更有分量。</p>
+          <div class="review-actions">
+            <button class="act" data-like="21">赞 <span class="num">64</span></button>
+            <button class="act" data-save>收藏</button>
+            <button class="act" data-comment>展开评论 2</button>
+          </div>
+          <div class="comment-panel">
+            <p class="comment-item">渡口风大：我读到“只肯讲自己亲眼看到的部分”那句，突然对贺德海肃然起敬。</p>
+            <p class="comment-item">小鱼干：这种写法其实很难，写得太隐晦就不好读，阴泽源卡得刚好。</p>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">苏</div>
+            <div>
+              <strong>苏小满</strong>
+              <small>2026年12月 · 全书读毕</small>
+            </div>
+          </div>
+          <p>结尾停在雨停的那一刻，我合上书坐了很久。程砚舟没有变得多么勇敢，他只是终于愿意把铜扣放回去。这种“没有赢，但往前走了一步”的结局，反而更像我认识的很多普通人。</p>
+          <div class="review-actions">
+            <button class="act" data-like="15">赞 <span class="num">92</span></button>
+            <button class="act" data-save>收藏</button>
+            <button class="act" data-comment>展开评论 4</button>
+          </div>
+          <div class="comment-panel">
+            <p class="comment-item">半盏茶：结尾我原本也觉得太平了，读完三天后才觉得好。</p>
+            <p class="comment-item">桥下有船：我倒是很想看程雨婷视角的外传。</p>
+            <p class="comment-item">一格窗：同意楼上，《骑蛇难下》很多情绪是留给读者的，不点破。</p>
+            <p class="comment-item">读者甲乙：寂寞书屋的导读帮了大忙，人物关系图很清晰。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于《骑蛇难下》的常见问答</h2>
+        <p>整理自寂寞书屋读者社区的高频提问，点击问题可展开答案。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">《骑蛇难下》适合什么阅读顺序？</button>
+          <div class="faq-a">建议按章节顺序阅读。全书前二十章以铺垫与线索安放为主，第三十章“雨夜祠堂”之后进入密集反转区。若时间有限，可先读第五章、第九章与第十五章，建立对窑镇旧事的整体印象，再回到起点完整阅读。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">书名“骑蛇难下”到底是什么意思？</button>
+          <div class="faq-a">这是山城的一句老话，形容人处在一个进退都不体面的位置。小说用这个隐喻写主人公的处境：他已经知道了真相的一部分，却既没有能力抽身，也没有资格裁决，只能在当下做出自己能承担的选择。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作者阴泽源还有其它作品吗？</button>
+          <div class="faq-a">据寂寞书屋的访谈记录，阴泽源此前的写作多围绕山城生活与手工业者群体展开，《骑蛇难下》是其篇幅最长、结构最完整的一部。作者在访谈中提到，之后仍在整理关于老窑工的口述资料，但尚未计划新的长篇。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">寂寞书屋提供哪些配套内容？</button>
+          <div class="faq-a">寂寞书屋为本作整理了章节速览卡片、人物关系速写、作者创作札记节选与读者讨论区。读者可以通过页面上方的章节筛选快速定位关键桥段，也可以在评论区留下自己的阅读判断。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBSCRIBE -->
+  <section id="subscribe" aria-labelledby="subTitle">
+    <div class="container">
+      <div class="subscribe">
+        <div>
+          <span class="eyebrow" style="color:#f4cf7d">Stay Updated</span>
+          <h2 id="subTitle">订阅《骑蛇难下》更新提醒</h2>
+          <p>留下邮箱，当寂寞书屋补充新的导读、札记或章节校订说明时，我们会第一时间通知你。我们只发送与本作相关的内容。</p>
+          <form class="sub-form" id="subForm" novalidate>
+            <label for="subEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="subEmail" type="email" placeholder="your@email.com" required>
+            <button class="btn btn-primary" type="submit">订阅更新</button>
+          </form>
+          <p class="sub-note" id="subNote">已有 3,280 位读者订阅本作更新提醒。</p>
+        </div>
+        <figure style="border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.25)">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=70" alt="《骑蛇难下》阅读场景：窗边书桌上的书与笔记本" loading="lazy" width="700" height="520">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>骑蛇难下 · 寂寞书屋</h3>
+        <p>本站为《骑蛇难下》作品导读与读者交流页面，由寂寞书屋编辑团队维护。页面内容包含章节速览、人物速写、作者札记节选与读者讨论，帮助读者完整理解阴泽源的这部作品。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">作品简介</a></li>
+          <li><a href="#chapters">章节速览</a></li>
+          <li><a href="#cast">人物关系</a></li>
+          <li><a href="#reviews">读者点评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读提示</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#subscribe">订阅更新提醒</a></li>
+          <li>建议使用最新版浏览器阅读</li>
+          <li>页面支持移动端自适应</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 寂寞书屋 《骑蛇难下》导读页 · 内容整理自读者社区与作者访谈</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 章节搜索 + 标签筛选 */
+  var grid = document.getElementById('chapterGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.chapter-card'));
+  var searchInput = document.getElementById('chapterSearch');
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var tagOk = (currentTag === 'all') || (tag === currentTag);
+      var kwOk = (!kw) || text.indexOf(kw) !== -1;
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.setAttribute('aria-pressed','false'); });
+      tab.setAttribute('aria-pressed','true');
+      currentTag = tab.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 评价：点赞、收藏、评论展开 */
+  document.getElementById('reviewList').addEventListener('click', function(e){
+    var btn = e.target.closest('button.act');
+    if(!btn) return;
+
+    if(btn.hasAttribute('data-like')){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.toggle('liked')){
+        numEl.textContent = n + 1;
+      } else {
+        numEl.textContent = n - 1;
+      }
+    }
+
+    if(btn.hasAttribute('data-save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入你的阅读收藏' : '已取消收藏');
+    }
+
+    if(btn.hasAttribute('data-comment')){
+      var card = btn.closest('.review');
+      var panel = card.querySelector('.comment-panel');
+      var isOpen = panel.classList.toggle('open');
+      var countMatch = btn.textContent.match(/\d+/);
+      var count = countMatch ? countMatch[0] : '';
+      btn.textContent = (isOpen ? '收起评论 ' : '展开评论 ') + count;
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var answer = q.nextElementSibling;
+    var open = q.getAttribute('aria-expanded') === 'true';
+    q.setAttribute('aria-expanded', open ? 'false' : 'true');
+    answer.classList.toggle('open', !open);
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subNote = document.getElementById('subNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var emailEl = document.getElementById('subEmail');
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(emailEl.value.trim())){
+      showToast('请输入有效的邮箱地址');
+      emailEl.focus();
+      return;
+    }
+    subNote.textContent = '订阅成功，更新提醒将发送至 ' + emailEl.value.trim() + '。';
+    emailEl.value = '';
+    showToast('订阅成功，感谢关注《骑蛇难下》');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮（scrollspy 简化版） */
+  var navLinks = Array.prototype.slice.call(siteNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  }, {passive:true});
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "寂寞书屋",
+      "url": "https://example.com/",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://example.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Book",
+      "name": "骑蛇难下",
+      "author": {
+        "@type": "Person",
+        "name": "阴泽源"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "寂寞书屋"
+      },
+      "inLanguage": "zh-CN",
+      "bookFormat": "https://schema.org/EBook",
+      "numberOfPages": 46,
+      "description": "《骑蛇难下》由阴泽源创作，寂寞书屋收录，讲述年轻主人公因家族旧事返乡追问真相的故事。",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.7",
+        "bestRating": "5",
+        "ratingCount": "3280"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "《骑蛇难下》适合什么阅读顺序？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建议按章节顺序阅读。全书前二十章以铺垫与线索安放为主，第三十章雨夜祠堂之后进入密集反转区。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "书名骑蛇难下是什么意思？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "这是山城的一句老话，形容人处在进退都不体面的位置。小说用这个隐喻写主人公在真相面前的处境。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
